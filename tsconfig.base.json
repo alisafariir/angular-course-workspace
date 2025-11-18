@@ -15,7 +15,7 @@
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
     "paths": {
-      "@C:/Program Files/Git/todos": ["features/todos/src/index.ts"]
+      "@/todos": ["features/todos/src/index.ts"]
     }
   },
   "exclude": ["node_modules", "tmp"]
